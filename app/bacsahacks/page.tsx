@@ -1,21 +1,32 @@
-import LandingHacks from "@/components/landinghacks";
-import SponsorsSection from "@/components/bacsahacks/SponsorsSection";
-import FaqSection from "@/components/bacsahacks/FaqSection";
+import LandingHacks from "@/components/landinghacks"
+import { ArrowUpRight } from "lucide-react"
 
 export default function BACSAHacksPage() {
   return (
-    <main className="bg-white">
+    <>
       <LandingHacks
         title="BACSA Hacks"
-        dateLabel="March 7th, 2026"
-        ctaText="Sign up"
-        ctaHref="https://forms.gle/tP1LvdJ6FUJ7kjBt9"
-        imageSrc="/hackathon/bacsahacks-hero.png"
+        dateLabel="Coming February 2027"
+        ctaText="Explore the 2026 projects"
+        ctaHref="#recap"
         descriptionTitle="About BACSA Hacks"
-        descriptionText={`BACSA Hacks is a one-day, in-person hackathon hosted by the Biotech and Computer Science Association (BACSA) at the University of Toronto, bringing together students passionate about technology, biology, and innovation. Teams will collaborate to build creative, data-driven solutions tackling real-world challenges in health, disease detection, and forensics, with guidance from workshops, mentors, and hands-on activities throughout the day. Whether you're a beginner or an experienced hacker, BACSA Hacks is designed to be an exciting, welcoming space to learn, build, and connect.`}
+        descriptionText="BACSA Hacks brings University of Toronto students together to build projects at the intersection of biotechnology and computer science. Teams collaborate on real-world challenges in areas like health, disease detection, and forensics."
       />
-      <SponsorsSection />
-      <FaqSection />
-    </main>
-  );
+      <section id="recap" className="scroll-mt-16 bg-slate-50 px-6 py-16 sm:py-24">
+        <div className="mx-auto max-w-4xl">
+          <h2 className="text-3xl font-bold text-bacsa-cloud-burst sm:text-4xl">BACSA Hacks 2026</h2>
+          <p className="mt-4 max-w-xl leading-relaxed text-slate-600">
+            Explore what participants built, from a biomechanics coaching tool to a medication safety app.
+          </p>
+          <a
+            href="https://bacsa-hacks26.devpost.com/project-gallery"
+            className="mt-6 inline-flex items-center gap-2 font-semibold text-bacsa-royal-blue underline underline-offset-4"
+          >
+            View the project gallery on Devpost
+            <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+          </a>
+        </div>
+      </section>
+    </>
+  )
 }
