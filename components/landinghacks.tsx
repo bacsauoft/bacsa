@@ -14,8 +14,8 @@ type LandingHacksProps = {
 export default function LandingHacks({
   title = "BACSA Hacks",
   dateLabel = "Date",
-  ctaText = "Sign up",
-  ctaHref = "/events",
+  ctaText,
+  ctaHref,
   imageSrc = "/hackathon/bacsahacks-hero.png",
   descriptionTitle = "Description",
   descriptionText = "Description of\nhackathon",
@@ -55,12 +55,14 @@ export default function LandingHacks({
               {dateLabel}
             </div>
 
-            <Link
-              href={ctaHref}
-              className="mt-6 sm:mt-8 inline-flex items-center justify-center rounded-full bg-teal-500 px-8 sm:px-10 py-3 sm:py-4 text-[16px] sm:text-[20px] font-semibold text-white shadow-sm transition-all duration-200 hover:bg-teal-600 hover:shadow-md"
-            >
-              {ctaText}
-            </Link>
+            {ctaText && ctaHref && (
+              <Link
+                href={ctaHref}
+                className="mt-6 sm:mt-8 inline-flex items-center justify-center rounded-full bg-teal-700 px-8 sm:px-10 py-3 sm:py-4 text-[16px] sm:text-[20px] font-semibold text-white shadow-sm transition-all duration-200 hover:bg-teal-800 hover:shadow-md"
+              >
+                {ctaText}
+              </Link>
+            )}
           </div>
         </div>
       </div>
