@@ -68,6 +68,8 @@ export function Navigation() {
             <Button
               variant="ghost"
               size="icon"
+              aria-label={isOpen ? "Close navigation" : "Open navigation"}
+              aria-expanded={isOpen}
               onClick={() => setIsOpen(!isOpen)}
               className="text-gray-700 hover:text-bacsa-mountain-meadow"
             >

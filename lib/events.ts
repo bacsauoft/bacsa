@@ -19,10 +19,10 @@ export const upcomingEvents: Event[] = [
     type: "Workshop",
   },
   {
-    title: "BACSA Hacks",
-    date: "February 2027",
+    title: "BACSAHacks 2027",
+    date: "February 20–21, 2027 (planned)",
     description:
-      "Build a project at the intersection of biotechnology and computer science with fellow University of Toronto students.",
+      "A weekend of biology, tech, and making things together. Signups open soon. Venue and full schedule to follow.",
     type: "Hackathon",
     detailsUrl: "/bacsahacks",
   },
@@ -80,16 +80,16 @@ export const pastEvents: PastEvent[] = [
       "Teams built projects that applied computing to real-world problems. Submissions included FormCop, a biomechanics coaching tool, and re-medy, a medication safety app. The Devpost gallery collects the projects and prize results.",
     photos: [
       {
-        src: "/events/bacsa-hacks-group.jpg",
-        alt: "Five people pose together on the stairs at BACSA Hacks 2026",
-        width: 800,
-        height: 1200,
+        src: "/events/bacsa-hacks-2026-group.jpg",
+        alt: "BACSA Hacks 2026 participants gather for a group photo in the lecture hall",
+        width: 1800,
+        height: 1350,
       },
       {
-        src: "/events/bacsa-hacks-awards.jpg",
-        alt: "A group poses with prizes at BACSA Hacks 2026",
-        width: 800,
-        height: 1200,
+        src: "/events/bacsa-hacks-2026-challenge.jpg",
+        alt: "A mock crime scene with evidence sheets and yellow tape set up for the 2026 hackathon challenge",
+        width: 1800,
+        height: 1350,
       },
     ],
     relatedLink: {
